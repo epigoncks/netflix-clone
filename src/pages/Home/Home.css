@@ -1,0 +1,97 @@
+.hero{
+    position: relative;
+}
+
+.hero::after{
+    content: '';
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(to bottom, transparent, #000 95%);
+    pointer-events: none;
+}
+
+.banner-img{
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent, black 75%);
+    -weblitmask-image: linear-gradient(to right, transparent, black 75%);
+    
+}
+
+.hero-caption{
+    position: absolute;
+    width: 100%;
+    padding: 6%;
+    bottom: 0;
+    z-index: 1;
+}
+
+.caption-details{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.caption-img{
+    width: min(42%, 420px);
+    max-width: 420px;
+}
+
+.hero-caption p{
+    max-width: 760px;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.hero-btns{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.hero-btns .btn img{
+    width: 25px;
+}
+
+.hero-btns .btn{
+    border: 0;
+    outline: 0;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-btns .btn.dark-btn{
+    color: white;
+    background: rgba(109, 109, 109, 0.55);
+    cursor: pointer;
+}
+
+.hero-btns .btn:hover{
+    background: rgba(109, 109, 109, 0.9);
+    cursor: pointer;
+}
+
+.more-cards{
+    padding-left: 6%;
+}
+
+@media (max-width: 800px){
+    .caption-img{
+        width: min(75%, 360px);
+    }
+
+    .hero-caption p{
+        font-size: 15px;
+    }
+}
+
